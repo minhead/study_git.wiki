@@ -7,7 +7,7 @@ https://gitlab.com/minhead/codepresso
 
 Id : cnghead@gmail.com
 
-`
+```
 로컬 저장소 생성
 cd ~/gittest
 mkdir my_project
@@ -15,5 +15,7 @@ mkdir my_project
 cd my_project
 
 ls -la
-'
+#git remote add[저장소 별칭][저장소 주소]
+git remote add origin 'https://gitlab.com/minhead/codepresso.git'
+```
 
