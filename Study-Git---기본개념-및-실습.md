@@ -83,3 +83,11 @@ vi AmendService.java -> 수정
 git add AmendService.java -> 스테이징 영역에 추가
 git commit --amend
 ```
+
+머밋 되돌리기 2
+이미 커밋을 만들었는데
+1) 커밋 히스토리를 유지하면서 내용만 rollback하는 경우
+2) 히스토리 관리가 매우 중요한 실무에서 주로 사용됨
+```
+git revert '마지막에 반영한 commit ID'
+```
