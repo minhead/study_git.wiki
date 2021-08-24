@@ -47,8 +47,11 @@ vi Testkk.java
 (코드작성)
 wq!
 
-//상태확인
+##상태확인
 git status
+
+##스테이징 영역에 변경점 추가
+git add Testkk.java
 ```
 
 작업 디렉토리의 파일 상태
@@ -56,3 +59,4 @@ Untracked
  : 변경점은 발생했으나, Git에 의해 관리되지 않은 파일
 Tracked
  : Git에 의해 관리되는 파일
+
