@@ -32,3 +32,12 @@ git init
 git remote add origin 'https://gitlab.com/minhead/codepresso.git'
 ```
 
+상태정보를 위한 기본 명령어
+```
+현재 폴더내 파일의 상태 확인하기
+git status
+
+커밋의 히스토리 확인
+git log
+```
+
