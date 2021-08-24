@@ -62,3 +62,11 @@ Untracked
 Tracked
  : Git에 의해 관리되는 파일
 ![](https://github.com/minhead/study_git/blob/main/capture_20210824.png?raw=true)
+
+커밋 생성
+의미있는 변경 단위라고 판단되면, 로컬 저장소에 영구적으로 저장한다.
+```
+git commit
+1) 에디터에서 입력상태로 만든다
+2) commit 메시지를 입력한다
+```
