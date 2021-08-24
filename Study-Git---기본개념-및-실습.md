@@ -6,6 +6,7 @@ GitLab
 https://gitlab.com/minhead/codepresso
 
 Id : cnghead@gmail.com
+
 `
 로컬 저장소 생성
 cd ~/gittest
@@ -15,3 +16,4 @@ cd my_project
 
 ls -la
 '
+
