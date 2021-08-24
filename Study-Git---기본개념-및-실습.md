@@ -71,3 +71,15 @@ git commit
 2) commit 메시지를 입력한다
 ```
 ![](https://github.com/minhead/study_git/blob/main/capture_20210824_2.png?raw=true)
+
+커밋 되돌리기
+```
+# 1) 최신 커밋 메시지를 수정하고 싶을 때
+git commit --amend
+
+# 2) 커밋에 추가할 변경점이 있을 때
+  파일 수정후 스테이징 영역에 추가
+vi AmendService.java -> 수정
+git add AmendService.java -> 스테이징 영역에 추가
+git commit --amend
+```
