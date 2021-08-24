@@ -92,3 +92,7 @@ git commit --amend
 ```
 git revert '마지막에 반영한 commit ID'
 ```
+### 원격 저장소에 커밋 반영하기
+```
+git push [저장소별칭][현재브랜치]
+```
