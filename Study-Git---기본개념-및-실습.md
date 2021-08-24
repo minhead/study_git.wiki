@@ -70,3 +70,4 @@ git commit
 1) 에디터에서 입력상태로 만든다
 2) commit 메시지를 입력한다
 ```
+![](https://github.com/minhead/study_git/blob/main/capture_20210824_2.png?raw=true)
