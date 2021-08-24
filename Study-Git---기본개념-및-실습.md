@@ -44,5 +44,10 @@ git log
 파일 생성 및 수정
 ```
 vi Testkk.java
+(코드작성)
+wq!
+
+//상태확인
+git status
 ```
 
