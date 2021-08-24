@@ -41,3 +41,8 @@ git status
 git log
 ```
 
+파일 생성 및 수정
+```
+vi Testkk.java
+```
+
