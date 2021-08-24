@@ -7,6 +7,12 @@ https://gitlab.com/minhead/codepresso
 
 Id : cnghead@gmail.com
 
+저장소를 생성 하는 방법
+1) clone 하기
+2) 로컬 저장소 생성 -> 초기화(git init) -> 원격저장소 연결(git remote add)
+
+
+
 로컬 저장소 생성
 ```
 cd ~/gittest
@@ -20,6 +26,8 @@ ls -la
 
 원격저장소와 연결하기
 ```
+git init
+
 #git remote add[저장소 별칭][저장소 주소]
 git remote add origin 'https://gitlab.com/minhead/codepresso.git'
 ```
