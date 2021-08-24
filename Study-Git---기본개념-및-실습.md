@@ -55,8 +55,10 @@ git add Testkk.java
 ```
 
 작업 디렉토리의 파일 상태
+
 Untracked
  : 변경점은 발생했으나, Git에 의해 관리되지 않은 파일
+
 Tracked
  : Git에 의해 관리되는 파일
 
