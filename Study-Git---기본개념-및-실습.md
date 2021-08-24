@@ -96,3 +96,4 @@ git revert '마지막에 반영한 commit ID'
 ```
 git push [저장소별칭][현재브랜치]
 ```
+![](https://github.com/minhead/study_git/blob/main/capture_git_003.png?raw=true)
